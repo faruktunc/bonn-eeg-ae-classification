@@ -1,0 +1,45 @@
+Alan,Deney,Ritim,K,Doğruluk,Duyarlılık,Özgüllük
+Zaman,tüm ritimler,-,3,100.00,100.00,100.00
+Zaman,yalnız,delta,3,90.00,91.00,89.00
+Zaman,çıkarılmış,delta,3,99.50,100.00,99.00
+Zaman,yalnız,teta,3,99.50,100.00,99.00
+Zaman,çıkarılmış,teta,3,99.00,100.00,98.00
+Zaman,yalnız,alfa,3,99.00,100.00,98.00
+Zaman,çıkarılmış,alfa,3,100.00,100.00,100.00
+Zaman,yalnız,beta,3,98.00,99.00,97.00
+Zaman,çıkarılmış,beta,3,100.00,100.00,100.00
+Zaman,yalnız,gama,3,93.50,95.00,92.00
+Zaman,çıkarılmış,gama,3,100.00,100.00,100.00
+Zaman,tüm ritimler,-,5,100.00,100.00,100.00
+Zaman,yalnız,delta,5,92.00,93.00,91.00
+Zaman,çıkarılmış,delta,5,99.50,100.00,99.00
+Zaman,yalnız,teta,5,99.50,100.00,99.00
+Zaman,çıkarılmış,teta,5,99.00,100.00,98.00
+Zaman,yalnız,alfa,5,99.00,100.00,98.00
+Zaman,çıkarılmış,alfa,5,100.00,100.00,100.00
+Zaman,yalnız,beta,5,97.50,99.00,96.00
+Zaman,çıkarılmış,beta,5,100.00,100.00,100.00
+Zaman,yalnız,gama,5,93.50,95.00,92.00
+Zaman,çıkarılmış,gama,5,100.00,100.00,100.00
+Frekans,tüm ritimler,-,3,100.00,100.00,100.00
+Frekans,yalnız,delta,3,95.50,96.00,95.00
+Frekans,çıkarılmış,delta,3,99.50,100.00,99.00
+Frekans,yalnız,teta,3,99.50,100.00,99.00
+Frekans,çıkarılmış,teta,3,99.50,100.00,99.00
+Frekans,yalnız,alfa,3,99.00,100.00,98.00
+Frekans,çıkarılmış,alfa,3,100.00,100.00,100.00
+Frekans,yalnız,beta,3,97.50,98.00,97.00
+Frekans,çıkarılmış,beta,3,100.00,100.00,100.00
+Frekans,yalnız,gama,3,91.00,92.00,90.00
+Frekans,çıkarılmış,gama,3,100.00,100.00,100.00
+Frekans,tüm ritimler,-,5,100.00,100.00,100.00
+Frekans,yalnız,delta,5,94.50,97.00,92.00
+Frekans,çıkarılmış,delta,5,99.50,100.00,99.00
+Frekans,yalnız,teta,5,99.50,100.00,99.00
+Frekans,çıkarılmış,teta,5,99.50,100.00,99.00
+Frekans,yalnız,alfa,5,99.00,100.00,98.00
+Frekans,çıkarılmış,alfa,5,100.00,100.00,100.00
+Frekans,yalnız,beta,5,98.50,100.00,97.00
+Frekans,çıkarılmış,beta,5,100.00,100.00,100.00
+Frekans,yalnız,gama,5,87.50,89.00,86.00
+Frekans,çıkarılmış,gama,5,100.00,100.00,100.00

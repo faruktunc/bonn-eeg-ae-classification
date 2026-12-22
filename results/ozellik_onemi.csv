@@ -1,0 +1,25 @@
+Alan,Özellik,K,Doğruluk,Duyarlılık,Özgüllük,Uzaklık payı (%)
+Zaman,ortalama,3,50.00,100.00,0.00,0.00
+Zaman,ortalama,5,50.00,100.00,0.00,0.00
+Zaman,standart_sapma,3,100.00,100.00,100.00,50.00
+Zaman,standart_sapma,5,100.00,100.00,100.00,50.00
+Zaman,çarpıklık,3,79.50,92.00,67.00,0.00
+Zaman,çarpıklık,5,75.50,86.00,65.00,0.00
+Zaman,basıklık,3,92.00,93.00,91.00,0.00
+Zaman,basıklık,5,92.00,91.00,93.00,0.00
+Zaman,entropi,3,87.50,91.00,84.00,0.00
+Zaman,entropi,5,85.50,90.00,81.00,0.00
+Zaman,rms,3,100.00,100.00,100.00,50.00
+Zaman,rms,5,100.00,100.00,100.00,50.00
+Frekans,ortalama,3,100.00,100.00,100.00,33.82
+Frekans,ortalama,5,99.50,100.00,99.00,33.82
+Frekans,standart_sapma,3,100.00,100.00,100.00,16.29
+Frekans,standart_sapma,5,100.00,100.00,100.00,16.29
+Frekans,çarpıklık,3,66.50,65.00,68.00,0.00
+Frekans,çarpıklık,5,68.50,67.00,70.00,0.00
+Frekans,basıklık,3,66.00,60.00,72.00,0.00
+Frekans,basıklık,5,67.50,69.00,66.00,0.00
+Frekans,entropi,3,72.50,74.00,71.00,0.00
+Frekans,entropi,5,72.50,72.00,73.00,0.00
+Frekans,rms,3,100.00,100.00,100.00,49.89
+Frekans,rms,5,100.00,100.00,100.00,49.89
