@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# Ham EEG kayıtları depoya eklenmez, bkz. data/README.md
+data/A
+data/E
