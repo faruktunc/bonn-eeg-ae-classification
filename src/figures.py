@@ -136,9 +136,9 @@ def pipeline_diagram():
 
 def confusion_matrices(outputs):
     """Makale Şekil 9 (LOO, zaman) ve Şekil 10 (holdout, frekans), K = 5; makale değerleriyle yan yana."""
-    panels = [("Zaman, Leave-one-out", "Melek (2024)", PAPER_CONFUSION["Zaman", "Leave-one-out"]),
+    panels = [("Zaman, Leave-one-out", "N. Melek (2024)", PAPER_CONFUSION["Zaman", "Leave-one-out"]),
               ("Zaman, Leave-one-out", "bu çalışma", outputs["Zaman", "Leave-one-out", 5]["cm"]),
-              ("Frekans, Holdout", "Melek (2024)", PAPER_CONFUSION["Frekans", "Holdout"]),
+              ("Frekans, Holdout", "N. Melek (2024)", PAPER_CONFUSION["Frekans", "Holdout"]),
               ("Frekans, Holdout", "bu çalışma", outputs["Frekans", "Holdout", 5]["cm"])]
     fig, axes = plt.subplots(1, 4, figsize=(7.5, 2.5))
     for ax, (setting, source, cm) in zip(axes, panels):
@@ -166,7 +166,7 @@ def accuracy_comparison(table):
         x = np.arange(4)
         ax.vlines(x, rows["Doğruluk"], rows["Doğruluk (makale)"], color="#c2c2c2", lw=1.5, zorder=1)
         ax.scatter(x, rows["Doğruluk (makale)"], s=95, facecolors="white", edgecolors=INK, lw=1.4,
-                   label="Melek (2024)", zorder=2)
+                   label="N. Melek (2024)", zorder=2)
         ax.scatter(x, rows["Doğruluk"], s=28, color=COLOR["A"], label="Bu çalışma", zorder=3)
         ax.set_title(method)
         ax.set_xticks(x, [f"{d}\nK = {k}" for d, k in zip(rows["Alan"], rows["K"])])

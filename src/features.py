@@ -1,4 +1,4 @@
-"""EEG ritimleri ve zaman/frekans alanı özellikleri (Melek 2024, Bölüm 3.2)."""
+"""EEG ritimleri ve zaman/frekans alanı özellikleri (N. Melek 2024, Bölüm 3.2)."""
 
 import numpy as np
 from scipy.signal import filtfilt, iirnotch

@@ -13,7 +13,7 @@ METHODS = {
     "5 katlı": StratifiedKFold(n_splits=5, shuffle=True, random_state=SEED),
 }
 
-# Melek (2024), Tablo 3-6, A/E sütunu: doğruluk, duyarlılık, özgüllük (%).
+# N. Melek (2024), Tablo 3-6, A/E sütunu: doğruluk, duyarlılık, özgüllük (%).
 # Yalnızca karşılaştırmada kullanılır.
 PAPER = {
     ("Zaman", 3): {"Holdout": (98.34, 100, 96.67), "Leave-one-out": (100, 100, 100),

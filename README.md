@@ -17,7 +17,7 @@ Bu depo, aşağıdaki makalenin yöntemini Bonn EEG veri setinin **A (sağlıkl�
 
 Doğruluk (%), K = 3 / K = 5:
 
-| Alan | Doğrulama | Melek (2024) | Bu çalışma |
+| Alan | Doğrulama | N. Melek (2024) | Bu çalışma |
 |:--|:--|--:|--:|
 | Zaman | Holdout | 98,34 / 98,34 | **100 / 100** |
 | Zaman | Leave-one-out | 100 / 100 | **100 / 100** |
